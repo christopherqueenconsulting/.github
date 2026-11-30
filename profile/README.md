@@ -104,9 +104,9 @@ Latest run of each check on its default branch, refreshed every weekday morning.
 <!-- CI-STATUS:START -->
 | Check | Latest result |
 | --- | --- |
-| [LEM unit tests](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) | [passed 11‑27](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/45987990288) |
-| [LEM deploy drift check](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) | [passed 11‑27](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/45982240111) |
-| [LEM prompt evals](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/prompt-evals.yml) | [passed 11‑23](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/45109789050) |
+| [LEM unit tests](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) | [passed 11‑30](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/46406446679) |
+| [LEM deploy drift check](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) | [passed 11‑30](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/46400316622) |
+| [LEM prompt evals](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/prompt-evals.yml) | [failed 11‑30](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/46351134985) |
 | [CPCC test suite](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/unit-tests.yml) | [passed 11‑19](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/runs/44614332854) |
 | [CPCC prompt evaluation](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/prompt-eval.yml) | [passed 11‑19](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/runs/44614332833) |
 | [CPCC PII guard](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/pii-guard.yml) | [passed 11‑19](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/runs/44614332897) |
