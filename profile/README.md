@@ -104,12 +104,12 @@ Latest run of each check on its default branch, refreshed every weekday morning.
 <!-- CI-STATUS:START -->
 | Check | Latest result |
 | --- | --- |
-| [LEM unit tests](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) | [passed 12‑01](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/46633908317) |
-| [LEM deploy drift check](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) | [passed 12‑01](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/46627773808) |
+| [LEM unit tests](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) | [passed 12‑02](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/46868510416) |
+| [LEM deploy drift check](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) | [passed 12‑02](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/46862363515) |
 | [LEM prompt evals](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/prompt-evals.yml) | [failed 11‑30](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/runs/46351134985) |
-| [CPCC test suite](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/unit-tests.yml) | [passed 11‑19](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/runs/44614332854) |
-| [CPCC prompt evaluation](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/prompt-eval.yml) | [passed 11‑19](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/runs/44614332833) |
-| [CPCC PII guard](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/pii-guard.yml) | [passed 11‑19](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/runs/44614332897) |
+| [CPCC test suite](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/unit-tests.yml) | [passed 12‑01](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/runs/46686720180) |
+| [CPCC prompt evaluation](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/prompt-eval.yml) | [passed 12‑01](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/runs/46686720207) |
+| [CPCC PII guard](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/pii-guard.yml) | [passed 12‑01](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/runs/46686720252) |
 <!-- CI-STATUS:END -->
 
 Small fixes to tools CQC builds on, merged by each project's maintainers:
