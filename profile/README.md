@@ -5,7 +5,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-dark.svg">
-  <img alt="Christopher Queen Consulting home page. Hand-off, not headcount. For engineering leaders and seed to Series B founders adding LLM, RAG and agent features. A timeline drawn to scale: a one-week audit for $1,500, then days 1 to 30 of a build priced in a written spec ($5,000 for the sample scope), then a written hand-off on day 31; the code is yours." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light.svg" width="100%">
+  <img alt="Christopher Queen Consulting home page. Change with receipts. Your auditor can pick changes an AI wrote. See them first. For B2B SaaS teams of 10 to 150 coding with Claude Code, Cursor or Copilot, before a SOC 2 or ISO 27001 audit or customer security review. The one-week AI Ops Audit, $1,500 fixed, grades four areas A to F from read-only records: checks (CI runs), cost tracking (statements, invoices, key lists), approvals (merge history) and undo paths (release history). An engineering read, not an audit opinion or readiness certification. CQC is not a CPA firm." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
 </a>
 
