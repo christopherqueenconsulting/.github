@@ -18,7 +18,7 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
 <a href="https://christopherqueenconsulting.com/schedule/?utm_source=github&utm_medium=org_profile">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-dark.svg">
-  <img alt="Book a free 30-minute call" src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-light.svg" width="300">
+  <img alt="Book a 30-min call" src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-light.svg" width="300">
 </picture>
 </a>
 
@@ -36,7 +36,7 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-dark.svg">
-  <img alt="The audit: one week, $1,500. Scorecard, 8 to 12 page report, readout. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-light.svg" width="94%" align="middle">
+  <img alt="The AI Ops Audit: one week, $1,500. Four areas graded A to F, a ranked fix list, a report, a readout. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-light.svg" width="94%" align="middle">
 </picture></summary>
 
 - **What it is:** your LLM spend and failures, traced and graded.
@@ -54,7 +54,7 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-dark.svg">
-  <img alt="The 30-day build. Priced in a written spec; $5,000 sample scope. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-light.svg" width="94%" align="middle">
+  <img alt="The 30-day build. Priced in a written spec first. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-light.svg" width="94%" align="middle">
 </picture></summary>
 
 - **What it is:** one working system, built in your repo over 30 days.
@@ -91,7 +91,7 @@ These are CQC's own running systems. Sources and fuller caveats: [the project wr
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-dark.svg">
-  <img alt="Code, live CI and upstream fixes. 4 repos, 6 live checks, 6 merged fixes. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-light.svg" width="94%" align="middle">
+  <img alt="Code, live CI and upstream fixes. 4 repos, 5 live checks, 6 merged fixes. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-light.svg" width="94%" align="middle">
 </picture></summary>
 
 - **[LinkedIn Engagement Manager](https://github.com/christopherqueenconsulting/linkedin_engagement_manager)**: a live web app for LinkedIn content and engagement (FastAPI, Celery, Redis, MySQL, React, Docker). Its write-up lists its limits: deployed and CI-gated, no revenue.
