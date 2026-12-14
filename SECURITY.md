@@ -8,9 +8,9 @@ Do not post vulnerability details in a public issue, pull request or discussion.
 2. If the button is not there, open a minimal public issue on the affected repository. Use a generic title such as "Security report". Do not name the component, the version or the type of bug. Say only that you have a security report. Include no details, no proof of concept and no personal data.
 3. If that repository has issues turned off or is archived, open the same minimal issue on the [.github repository](https://github.com/christopherqueenconsulting/.github/issues) and name the affected repository.
 
-## What happens next
+## After you report
 
-A maintainer of this organization will reply in the issue with a private way to share the details, such as a draft GitHub security advisory that a maintainer opens and invites you to. Send details only after that reply, and only through that private way. A genuine reply shows an Owner or Member badge on the comment. Never send details to an email address, link or chat that anyone else posts in the issue, and ignore anyone else who answers.
+A maintainer of this organization will reply in the issue with a private way to share the details, such as a draft GitHub security advisory that a maintainer opens and invites you to. Send details only after that reply, and only through that private way. A genuine reply shows an Owner or Member badge of this organization on the comment. Never send details to an email address, link or chat that anyone else posts in the issue, and ignore anyone else who answers.
 
 We do not publish a response-time target. If you have had no reply, comment once more on the same issue with no details. If there is still none, open a second minimal issue on the [.github repository](https://github.com/christopherqueenconsulting/.github/issues) that links the first one and names the repository.
 
