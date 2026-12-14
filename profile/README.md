@@ -9,9 +9,13 @@
 </picture>
 </a>
 
-**Christopher Queen Consulting (CQC) builds LLM, RAG and agent features.**
+**Christopher Queen Consulting (CQC): change with receipts.**
 
-**It puts the checks that catch their failures in&nbsp;your&nbsp;repo.**
+**Your auditor can pick changes an AI wrote. CQC grades your change trail first, in one&nbsp;week.**
+
+For B2B SaaS teams of 10 to 150 coding with Claude Code, Cursor or Copilot, before a SOC 2 or ISO 27001 audit or customer security review.
+
+An engineering read, not an audit opinion or readiness certification. CQC is not a CPA&nbsp;firm.
 
 One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
 
@@ -39,32 +43,26 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
   <img alt="The AI Ops Audit: one week, $1,500. Four areas graded A to F, a ranked fix list, a report, a readout. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-light.svg" width="94%" align="middle">
 </picture></summary>
 
-- **What it is:** your LLM spend and failures, traced and graded.
-- **You get:** a scorecard that grades five areas A to F, an 8 to 12 page report with a costed fix list, and a readout call.
-- **You keep:** the fix list, written so your team can act on it without CQC.
-- **Access:** read-only, to your LLM logs and bills, under your NDA.
-- **Not a fit:** companies not yet running LLMs in production, or teams that want slides instead of a system.
+- **What it is:** your change trail, graded A to F in four areas from read-only records: checks (CI runs), cost tracking (card statements, invoices, API-key lists), approvals (merge history) and undo paths (release history).
+- **Price:** $1,500, fixed. One week.
+- **You get:** four A to F grades, a ranked fix list, a report and a readout call.
+- **Guarantee:** In one week you get a graded receipt score for each of the four areas and a ranked fix list with sources. If you don't, you don't pay.
+- **How the guarantee works:** the week starts the next business day after CQC has the read-only access listed in the intake email. Not delivered by the end of that week: full refund within 5 business days.
+- **Access:** read-only. No production or customer data. Access ends at the readout. Key lists are names, owners and last-used dates, never key values. CQC signs your NDA before the first call.
+- **What CQC will not do:** sign off on your controls, guarantee audit opinions, deals or uptime, write a SOC 2 report, or pass a bot's step off as a person's approval.
 
 [Read the audit page](https://christopherqueenconsulting.com/ai-ops-audit/?utm_source=github&utm_medium=org_profile).
 
 </details>
 
 <details>
-<summary><picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-phone-dark.svg">
-  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-dark.svg">
-  <img alt="The 30-day build. Priced in a written spec first. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-light.svg" width="94%" align="middle">
-</picture></summary>
+<summary><strong>The monthly service. Optional, after the audit.</strong></summary>
 
-- **What it is:** one working system, built in your repo over 30 days.
-- **Price:** set in a written spec before day 1. The sample scope, an agent eval harness, is $5,000.
-- **You get:** working software, committed in your repo as it is built, then a written hand-off on day 31 to whoever you hire.
-- **You keep:** the code, which the agreement assigns to you.
-- **If the scope changes:** a new spec is written. No invoice arrives mid-build.
-- **First client:** CQC has no published client engagement yet. The build page says the $5,000 sample price reflects that you would be the first build client.
+- **What it is:** optional, after the audit. CQC works the fixes with your team.
+- **Exit:** a paid hand-off, when you want your team to run it without CQC.
+- **First client:** CQC has no published client engagement yet.
 
-[Read the build page](https://build.christopherqueenconsulting.com/?utm_source=github&utm_medium=org_profile).
+[Read the home page offer section](https://christopherqueenconsulting.com/?utm_source=github&utm_medium=org_profile).
 
 </details>
 
@@ -99,13 +97,12 @@ These are CQC's own running systems. Sources and fuller caveats: [the project wr
 - **[cqc](https://github.com/gitchrisqueen/cqc)** (Christopher Queen's personal account): a small command-line tool that serves these checks as Model Context Protocol (MCP) tools.
 - **[litellm-complexity-router](https://github.com/gitchrisqueen/litellm-complexity-router)** (Christopher Queen's personal account): a public extract of a model router that scores a prompt and picks a model tier, with evals and a labelled 120-row set.
 
-Latest run of each check on its default branch, drawn live by shields.io from the workflow's own status. LEM runs its deploy drift check hourly and its prompt evals weekly. CPCC runs its prompt evaluation when prompts change. The other checks run on every change.
+Latest run of each check on its default branch, drawn live by shields.io from the workflow's own status. LEM runs its deploy drift check hourly. CPCC runs its prompt evaluation when prompts change. The other checks run on every change.
 
 | Check | Latest result |
 | --- | --- |
 | [LEM unit tests](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) | [![LEM unit tests: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/linkedin_engagement_manager/unit-tests.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) |
 | [LEM deploy drift check](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) | [![LEM deploy drift check: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/linkedin_engagement_manager/deploy-drift-check.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) |
-| [LEM prompt evals](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/prompt-evals.yml) | [![LEM prompt evals: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/linkedin_engagement_manager/prompt-evals.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/prompt-evals.yml) |
 | [CPCC test suite](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/unit-tests.yml) | [![CPCC test suite: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/cpcc_task_automation/unit-tests.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/unit-tests.yml) |
 | [CPCC prompt evaluation](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/prompt-eval.yml) | [![CPCC prompt evaluation: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/cpcc_task_automation/prompt-eval.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/prompt-eval.yml) |
 | [CPCC PII guard](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/pii-guard.yml) | [![CPCC PII guard: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/cpcc_task_automation/pii-guard.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/pii-guard.yml) |
@@ -120,4 +117,6 @@ Small fixes to tools CQC builds on, merged by each project's maintainers:
 
 </details>
 
-[Contact](https://christopherqueenconsulting.com/contact-us/?utm_source=github&utm_medium=org_profile) or, for AI assistants, [christopherqueenconsulting.com/for-agents](https://christopherqueenconsulting.com/for-agents/?utm_source=github&utm_medium=org_profile).
+The 30-day build, an agent eval harness as the sample scope, is described on its own page: [build details](https://build.christopherqueenconsulting.com/?utm_source=github&utm_medium=org_profile). It sits below the audit and the monthly service.
+
+[Contact](https://christopherqueenconsulting.com/contact-us/?utm_source=github&utm_medium=org_profile) or, for AI assistants, [christopherqueenconsulting.com/for-agents](https://christopherqueenconsulting.com/for-agents/?utm_source=github&utm_medium=org_profile). Christopher's own projects: [github.com/gitchrisqueen](https://github.com/gitchrisqueen).
