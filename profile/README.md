@@ -5,18 +5,11 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-dark.svg">
-  <img alt="Christopher Queen Consulting. A line drawing of a timeline to scale: the one-week audit, the 30-day build and the day-31 hand-off." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light.svg" width="100%">
+  <img alt="Christopher Queen Consulting home page. Change with receipts. Your auditor can pick changes an AI wrote. See them first. For B2B SaaS teams of 10 to 150 coding with Claude Code, Cursor or Copilot, before a SOC 2 or ISO 27001 audit or customer security review. The one-week AI Ops Audit, $1,500 fixed, grades four areas A to F from read-only records: checks (CI runs), cost tracking (statements, invoices, key lists), approvals (merge history) and undo paths (release history). An engineering read, not an audit opinion or readiness certification. CQC is not a CPA firm." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
 </a>
 
-<a href="https://christopherqueenconsulting.com/schedule/?utm_source=github&utm_medium=org_profile">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-dark.svg">
-  <img alt="Book a 30-min call" src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-light.svg" width="300">
-</picture>
-</a>
-
-# Christopher Queen Consulting (CQC): change with receipts
+**Christopher Queen Consulting (CQC): change with receipts.**
 
 **Your auditor can pick changes an AI wrote. CQC grades your change trail first, in one&nbsp;week.**
 
@@ -25,6 +18,13 @@ For B2B SaaS teams of 10 to 150 coding with Claude Code, Cursor or Copilot, befo
 An engineering read, not an audit opinion or readiness certification. CQC is not a CPA&nbsp;firm.
 
 One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
+
+<a href="https://christopherqueenconsulting.com/schedule/?utm_source=github&utm_medium=org_profile">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-dark.svg">
+  <img alt="Book a 30-min call" src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-light.svg" width="300">
+</picture>
+</a>
 
 <a href="https://github.com/gitchrisqueen/gitchrisqueen/blob/main/docs/PROOF.md">
 <picture>
@@ -40,7 +40,7 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-dark.svg">
-  <img alt="The AI Ops Audit: one week, $1,500. Four areas graded A to F, a ranked fix list, a report, a readout. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-light.svg" width="100%">
+  <img alt="The AI Ops Audit: one week, $1,500. Four areas graded A to F, a ranked fix list, a report, a readout. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-light.svg" width="94%" align="middle">
 </picture></summary>
 
 - **What it is:** your change trail, graded A to F in four areas from read-only records: checks (CI runs), cost tracking (card statements, invoices, API-key lists), approvals (merge history) and undo paths (release history).
@@ -56,12 +56,7 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
 </details>
 
 <details>
-<summary><picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-phone-dark.svg">
-  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-dark.svg">
-  <img alt="The monthly service. Optional, after the audit. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-light.svg" width="100%">
-</picture></summary>
+<summary><strong>The monthly service. Optional, after the audit.</strong></summary>
 
 - **What it is:** optional, after the audit. CQC works the fixes with your team.
 - **Exit:** a paid hand-off, when you want your team to run it without CQC.
@@ -76,7 +71,7 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-dark.svg">
-  <img alt="The three checks, with their limits. Compiler gate, drift gate, health check. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-light.svg" width="100%">
+  <img alt="The three checks, with their limits. Compiler gate, drift gate, health check. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-light.svg" width="94%" align="middle">
 </picture></summary>
 
 **A model grades work, and nothing checks it.** CPCC Task Automation is a grading tool Christopher Queen built for his courses at Central Piedmont Community College (CPCC). Since [pull request #267](https://github.com/christopherqueenconsulting/cpcc_task_automation/pull/267), a real compiler decides whether code compiles before the model's score counts. If the compiler cannot run, the result is "cannot verify" and the model's judgment stands. One wrong "does not compile" verdict had dropped a submission's whole grade to the minimum. How often the model made that mistake was not measured, so there is no rate.
@@ -94,7 +89,7 @@ These are CQC's own running systems. Sources and fuller caveats: [the project wr
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-dark.svg">
-  <img alt="Code, live CI and upstream fixes. 4 repos, 5 live checks, 3 merged fixes. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-light.svg" width="100%">
+  <img alt="Code, live CI and upstream fixes. 4 repos, 5 live checks, 6 merged fixes. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-light.svg" width="94%" align="middle">
 </picture></summary>
 
 - **[LinkedIn Engagement Manager](https://github.com/christopherqueenconsulting/linkedin_engagement_manager)**: a live web app for LinkedIn content and engagement (FastAPI, Celery, Redis, MySQL, React, Docker). Its write-up lists its limits: deployed and CI-gated, no revenue.
@@ -115,26 +110,13 @@ Latest run of each check on its default branch, drawn live by shields.io from th
 Small fixes to tools CQC builds on, merged by each project's maintainers:
 
 - [langchain-ai/langchain #15251](https://github.com/langchain-ai/langchain/pull/15251): fixes LangChain's dev container build.
+- [PostHog/posthog-openclaw #15](https://github.com/PostHog/posthog-openclaw/pull/15) and [#35](https://github.com/PostHog/posthog-openclaw/pull/35): PostHog's LLM analytics plugin for OpenClaw reads its API key and host from environment variables when the config has none.
 - [taylorwilsdon/google_workspace_mcp #644](https://github.com/taylorwilsdon/google_workspace_mcp/pull/644): the Google Workspace MCP server reads the Google account from an environment variable in single-user mode.
+- [Martian-Engineering/lossless-claw #418](https://github.com/Martian-Engineering/lossless-claw/pull/418): a context-management plugin for OpenClaw reports success for a manual compaction when the context is already under target.
 - [future-agi/future-agi #1327](https://github.com/future-agi/future-agi/pull/1327): the eval log's explanation panel in this open-source LLM evaluation platform scrolls, so long explanations are not cut off.
 
 </details>
 
-<details>
-<summary><picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-phone-dark.svg">
-  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-dark.svg">
-  <img alt="The 30-day build: $5,000 for the sample scope, 30 days, hand-off on day 31. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-build-light.svg" width="100%">
-</picture></summary>
-
-- **What it is:** a fixed-price build, scoped in a written spec before the clock starts, shipped in 30 days. The sample scope is an agent eval harness.
-- **Price:** $5,000 for the sample scope, fixed in the spec. The call and the written spec are free.
-- **You get:** working software in your repo, the eval suite with cost and latency numbers, and a written hand-off, on day 31.
-- **Where it sits:** below the audit and the monthly service.
-
-[Read the build page](https://build.christopherqueenconsulting.com/?utm_source=github&utm_medium=org_profile).
-
-</details>
+The 30-day build, an agent eval harness as the sample scope, is described on its own page: [build details](https://build.christopherqueenconsulting.com/?utm_source=github&utm_medium=org_profile). It sits below the audit and the monthly service.
 
 [Contact](https://christopherqueenconsulting.com/contact-us/?utm_source=github&utm_medium=org_profile) or, for AI assistants, [christopherqueenconsulting.com/for-agents](https://christopherqueenconsulting.com/for-agents/?utm_source=github&utm_medium=org_profile). Christopher's own projects: [github.com/gitchrisqueen](https://github.com/gitchrisqueen).
