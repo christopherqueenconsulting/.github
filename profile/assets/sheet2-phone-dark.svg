@@ -28,7 +28,6 @@
   <rect width="720" height="990" rx="8" fill="#12161D"/>
   <rect x="24" y="24" width="672" height="942" fill="url(#g)"/>
   <rect x="24" y="24" width="672" height="942" fill="none" stroke="#EDEBE3" stroke-width="1.5"/>
-  <rect x="32" y="32" width="656" height="926" fill="none" stroke="#C8B53A" stroke-width="1" opacity=".7"/>
   <text class="h2" x="72" y="120">Where LLM features</text>
   <text class="h2" x="72" y="172">break, and what</text>
   <text class="h2" x="72" y="224">catches it</text>

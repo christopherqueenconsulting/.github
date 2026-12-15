@@ -25,7 +25,7 @@
     {
       "path": "profile/assets/cta-*.svg",
       "kind": "image",
-      "description": "Call-to-action button: 'Book a free 30-minute call', navy fill in light, lifted gold in dark.",
+      "description": "Call-to-action button: 'Book a free 30-minute call', navy fill in light, lifted gold in dark. Contrast checked: light #F6F6F2 on #0F1B2D is 15.95:1; dark #12161D on #C8B53A is 8.74:1 (WCAG AA needs 4.5:1).",
       "owner": "Christopher Queen Consulting",
       "licence": "owner-made",
       "max_display_px": {
