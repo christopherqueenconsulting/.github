@@ -10,13 +10,13 @@ Do not post vulnerability details in a public issue, pull request or discussion.
 
 ## After you report
 
-A maintainer of this organization will reply in the issue with a private way to share the details, such as a draft GitHub security advisory that a maintainer opens and invites you to. Send details only after that reply, and only through that private way. A genuine reply shows an Owner or Member badge of this organization on the comment. Never send details to an email address, link or chat that anyone else posts in the issue, and ignore anyone else who answers.
+The CQC maintainers own security reports for this organization. Targets, counted from the day your report is posted:
 
-We do not publish a response-time target. If you have had no reply, comment once more on the same issue with no details. If there is still none, open a second minimal issue on the [.github repository](https://github.com/christopherqueenconsulting/.github/issues) that links the first one and names the repository.
+- **Acknowledgement:** within 5 business days.
+- **Confirm or decline:** within 30 days. We tell you which, and why if we decline.
+- **Disclosure:** within 90 days of confirming the report, we publish a fix or an advisory. We agree the timing with you where we can.
 
-After you report, a maintainer acknowledges the report in the issue, confirms or declines it, fixes it if confirmed, and discloses it in coordination with you. Tell us in the private exchange whether you want credit. If the report is about an exposed secret or credential, the repository maintainer revokes and rotates it as soon as the report is confirmed.
-
-If you already posted details publicly by mistake, say so in the same issue without repeating the details, so a maintainer can hide or delete them. GitHub keeps edit history and others may already have copied the content, so editing or deleting does not remove the exposure. Treat any secret in it as compromised and revoke or rotate it if it is yours.
+If you have had no acknowledgement after 5 business days, comment once more on the same issue with no details. If there is still none after 10 business days, open a second minimal issue on the [.github repository](https://github.com/christopherqueenconsulting/.github/issues) that links the first one and names the repository.
 
 ## Scope
 
