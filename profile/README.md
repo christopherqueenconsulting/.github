@@ -56,7 +56,12 @@ I am one engineer, Christopher Queen.
 </details>
 
 <details>
-<summary><strong>The monthly service. Optional, after the audit.</strong></summary>
+<summary><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-phone-dark.svg">
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-dark.svg">
+  <img alt="The monthly service. Optional, after the audit. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-light.svg" width="94%" align="middle">
+</picture></summary>
 
 - **What it is:** optional, after the audit. I work the fixes with your team.
 - **Exit:** a paid hand-off, when you want your team to run it without me.
