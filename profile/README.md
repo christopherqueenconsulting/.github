@@ -20,10 +20,6 @@
 
 I grade your change trail first, in one&nbsp;week.
 
-For B2B SaaS teams of 10 to 150 coding with Claude Code, Cursor or Copilot, before a SOC 2 or ISO 27001 audit or customer security review.
-
-An engineering read, not an audit opinion or readiness certification. I am not a CPA&nbsp;firm.
-
 I am one engineer, Christopher Queen.
 
 <a href="https://github.com/gitchrisqueen/gitchrisqueen/blob/main/docs/PROOF.md">
@@ -46,10 +42,10 @@ I am one engineer, Christopher Queen.
 - **What it is:** I grade your change trail A to F in four areas from read-only records: checks (CI runs), cost tracking (card statements, invoices, API-key lists), approvals (merge history) and undo paths (release history).
 - **Price:** $1,500, fixed. One week.
 - **You get:** four A to F grades, a ranked fix list, a report and a readout call.
+- **After you say yes:** I send an intake email that lists the read-only access I need. The week starts the next business day after I have it.
 - **Guarantee:** In one week you get a graded receipt score for each of the four areas and a ranked fix list with sources. If you don't, you don't pay.
 - **How the guarantee works:** the week starts the next business day after I have the read-only access listed in the intake email. Not delivered by the end of that week: full refund within 5 business days.
 - **Access:** read-only. No production or customer data. Access ends at the readout. Key lists are names, owners and last-used dates, never key values. I sign your NDA before the first call.
-- **What I will not do:** write your audit opinion or a readiness certification. The audit is an engineering read.
 
 [Read the audit page](https://christopherqueenconsulting.com/ai-ops-audit/?utm_source=github&utm_medium=org_profile).
 
@@ -64,6 +60,7 @@ I am one engineer, Christopher Queen.
 </picture></summary>
 
 - **What it is:** optional, after the audit. I work the fixes with your team.
+- **Price:** not published on this page. Ask on the call.
 - **Exit:** a paid hand-off, when you want your team to run it without me.
 - **First client:** I have no published client engagement yet.
 
@@ -79,13 +76,13 @@ I am one engineer, Christopher Queen.
   <img alt="The three checks, with their limits. Compiler gate, drift gate, health check. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-light.svg" width="100%" align="middle">
 </picture></summary>
 
-**A model grades work, and nothing checks it.** CPCC Task Automation is a grading tool Christopher Queen built for his courses at Central Piedmont Community College (CPCC). Since [pull request #267](https://github.com/christopherqueenconsulting/cpcc_task_automation/pull/267), a real compiler decides whether code compiles before the model's score counts. If the compiler cannot run, the result is "cannot verify" and the model's judgment stands. One wrong "does not compile" verdict had dropped a submission's whole grade to the minimum. How often the model made that mistake was not measured, so there is no rate.
+**A model grades work, and nothing checks it.** CPCC Task Automation is a grading tool I built for my courses at Central Piedmont Community College (CPCC). Since [pull request #267](https://github.com/christopherqueenconsulting/cpcc_task_automation/pull/267), a real compiler decides whether code compiles before the model's score counts. If the compiler cannot run, the result is "cannot verify" and the model's judgment stands. One wrong "does not compile" verdict had dropped a submission's whole grade to the minimum. How often the model made that mistake was not measured, so there is no rate.
 
 **A release waits, and nobody is told.** LinkedIn Engagement Manager (LEM) is a live web app. Since [pull request #2194](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/pull/2194), a classifier sorts each database migration. Safe, additive changes ship on their own; anything else holds and opens an issue. An hourly check alerts when a release has waited more than 3 hours. The classifier was run over the 134 migrations that existed at that pull request. It would have shipped 102 and held 32, each with a named reason. It has 68 tests.
 
-**A job runs green and produces nothing.** Panthera is a scheduled data pipeline on Christopher Queen's personal GitHub account. Since [pull request #66](https://github.com/gitchrisqueen/panthera/pull/66), a daily health check scores each finished day and opens an issue for a dead one. Its threshold was set on past data, not held out.
+**A job runs green and produces nothing.** Panthera is a scheduled data pipeline on my personal GitHub account. Since [pull request #66](https://github.com/gitchrisqueen/panthera/pull/66), a daily health check scores each finished day and opens an issue for a dead one. Its threshold was set on past data, not held out.
 
-CPCC Task Automation and LEM are CQC projects. Panthera is Christopher Queen's personal project. Sources and fuller caveats: [the project write-ups](https://github.com/gitchrisqueen/gitchrisqueen/blob/main/docs/PROOF.md).
+CPCC Task Automation and LEM are CQC projects. Panthera is my personal project. Sources and fuller caveats: [the project write-ups](https://github.com/gitchrisqueen/gitchrisqueen/blob/main/docs/PROOF.md).
 
 </details>
 
@@ -94,23 +91,23 @@ CPCC Task Automation and LEM are CQC projects. Panthera is Christopher Queen's p
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-dark.svg">
-  <img alt="Code, live CI and upstream fixes. 4 repos, 5 live checks, 6 merged fixes. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-light.svg" width="100%" align="middle">
+  <img alt="Code, live CI and upstream fixes. 4 repos, 5 live checks, 3 merged fixes. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-light.svg" width="100%" align="middle">
 </picture></summary>
 
 - **[LinkedIn Engagement Manager](https://github.com/christopherqueenconsulting/linkedin_engagement_manager)**: a live web app for LinkedIn content and engagement (FastAPI, Celery, Redis, MySQL, React, Docker). Its write-up lists its limits: deployed and CI-gated, no revenue.
-- **[CPCC Task Automation](https://github.com/christopherqueenconsulting/cpcc_task_automation)**: grading and admin automation built by Christopher Queen for his own college courses. Grades go back as drafts where the platform allows one, so a person publishes them. Its write-up says he is its only user.
-- **[cqc](https://github.com/gitchrisqueen/cqc)** (Christopher Queen's personal account): a small command-line tool that serves these checks as Model Context Protocol (MCP) tools.
-- **[litellm-complexity-router](https://github.com/gitchrisqueen/litellm-complexity-router)** (Christopher Queen's personal account): a public extract of a model router that scores a prompt and picks a model tier, with evals and a labelled 120-row set.
+- **[CPCC Task Automation](https://github.com/christopherqueenconsulting/cpcc_task_automation)**: grading and admin automation built by me for my own college courses. Grades go back as drafts where the platform allows one, so a person publishes them. Its write-up says I am its only user.
+- **[cqc](https://github.com/gitchrisqueen/cqc)** (my personal account): a small command-line tool that serves these checks as Model Context Protocol (MCP) tools.
+- **[litellm-complexity-router](https://github.com/gitchrisqueen/litellm-complexity-router)** (my personal account): a public extract of a model router that scores a prompt and picks a model tier, with evals and a labelled 120-row set.
 
 Latest run of each check on its default branch, drawn live by shields.io from the workflow's own status. LEM runs its deploy drift check hourly. CPCC runs its prompt evaluation when prompts change. The other checks run on every change.
 
 | Check | Latest result |
 | --- | --- |
-| [LEM unit tests](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) | [![LEM unit tests: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/linkedin_engagement_manager/unit-tests.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) |
-| [LEM deploy drift check](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) | [![LEM deploy drift check: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/linkedin_engagement_manager/deploy-drift-check.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) |
-| [CPCC test suite](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/unit-tests.yml) | [![CPCC test suite: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/cpcc_task_automation/unit-tests.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/unit-tests.yml) |
-| [CPCC prompt evaluation](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/prompt-eval.yml) | [![CPCC prompt evaluation: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/cpcc_task_automation/prompt-eval.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/prompt-eval.yml) |
-| [CPCC PII guard](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/pii-guard.yml) | [![CPCC PII guard: latest run on the default branch](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/cpcc_task_automation/pii-guard.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/pii-guard.yml) |
+| [LEM unit tests](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) | [![LEM unit tests status badge, result also on the linked Actions page](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/linkedin_engagement_manager/unit-tests.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/unit-tests.yml) |
+| [LEM deploy drift check](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) | [![LEM deploy drift check status badge, result also on the linked Actions page](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/linkedin_engagement_manager/deploy-drift-check.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/actions/workflows/deploy-drift-check.yml) |
+| [CPCC test suite](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/unit-tests.yml) | [![CPCC test suite status badge, result also on the linked Actions page](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/cpcc_task_automation/unit-tests.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/unit-tests.yml) |
+| [CPCC prompt evaluation](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/prompt-eval.yml) | [![CPCC prompt evaluation status badge, result also on the linked Actions page](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/cpcc_task_automation/prompt-eval.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/prompt-eval.yml) |
+| [CPCC PII guard](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/pii-guard.yml) | [![CPCC PII guard status badge, result also on the linked Actions page](https://img.shields.io/github/actions/workflow/status/christopherqueenconsulting/cpcc_task_automation/pii-guard.yml?label=latest%20run&labelColor=24292f&style=flat-square)](https://github.com/christopherqueenconsulting/cpcc_task_automation/actions/workflows/pii-guard.yml) |
 
 Small fixes to tools CQC builds on, merged by each project's maintainers:
 
@@ -120,4 +117,4 @@ Small fixes to tools CQC builds on, merged by each project's maintainers:
 
 </details>
 
-[Contact](https://christopherqueenconsulting.com/contact-us/?utm_source=github&utm_medium=org_profile) or, for AI assistants, [christopherqueenconsulting.com/for-agents](https://christopherqueenconsulting.com/for-agents/?utm_source=github&utm_medium=org_profile). Christopher's own projects: [github.com/gitchrisqueen](https://github.com/gitchrisqueen).
+[Contact](https://christopherqueenconsulting.com/contact-us/?utm_source=github&utm_medium=org_profile) or, for AI assistants, [christopherqueenconsulting.com/for-agents](https://christopherqueenconsulting.com/for-agents/?utm_source=github&utm_medium=org_profile). My own projects: [github.com/gitchrisqueen](https://github.com/gitchrisqueen).
