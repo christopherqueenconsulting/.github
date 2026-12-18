@@ -5,7 +5,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-dark.svg">
-  <img alt="Christopher Queen Consulting: change with receipts. Your auditor can pick changes an AI wrote. See them first." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light.svg" width="100%">
+  <img alt="Your auditor can pick changes an AI wrote. See them first. For B2B SaaS teams of 10 to 150 coding with Claude Code, Cursor or Copilot, before a SOC 2 or ISO 27001 audit or customer security review. The one-week AI Ops Audit: four areas graded A to F. $1,500, fixed. An engineering read, not an audit opinion or readiness certification. CQC is not a CPA firm. Opens the Christopher Queen Consulting site." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
 </a>
 
@@ -16,9 +16,7 @@
 </picture>
 </a>
 
-# Christopher Queen Consulting (CQC): change with receipts
-
-I grade your change trail first, in one&nbsp;week.
+# Christopher Queen Consulting (CQC)
 
 I am one engineer, Christopher Queen.
 
@@ -42,7 +40,7 @@ I am one engineer, Christopher Queen.
 - **What it is:** I grade your change trail A to F in four areas from read-only records: checks (CI runs), cost tracking (card statements, invoices, API-key lists), approvals (merge history) and undo paths (release history).
 - **Price:** $1,500, fixed. One week.
 - **You get:** four A to F grades, a ranked fix list, a report and a readout call.
-- **After you say yes:** I send an intake email that lists the read-only access I need. The week starts the next business day after I have it.
+- **After you say yes:** I send an intake email that lists the read-only access I need.
 - **Guarantee:** In one week you get a graded receipt score for each of the four areas and a ranked fix list with sources. If you don't, you don't pay.
 - **How the guarantee works:** the week starts the next business day after I have the read-only access listed in the intake email. Not delivered by the end of that week: full refund within 5 business days.
 - **Access:** read-only. No production or customer data. Access ends at the readout. Key lists are names, owners and last-used dates, never key values. I sign your NDA before the first call.
