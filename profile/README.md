@@ -40,7 +40,7 @@ I am one engineer, Christopher Queen.
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-dark.svg">
-  <img alt="AI Ops Audit: one week, $1,500. Four A to F grades, fix list, report, readout. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-light.svg" width="94%" align="middle">
+  <img alt="AI Ops Audit: one week, $1,500. Four A to F grades, fix list, report, readout. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-light.svg" width="100%" align="middle">
 </picture></summary>
 
 - **What it is:** I grade your change trail A to F in four areas from read-only records: checks (CI runs), cost tracking (card statements, invoices, API-key lists), approvals (merge history) and undo paths (release history).
@@ -60,7 +60,7 @@ I am one engineer, Christopher Queen.
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-dark.svg">
-  <img alt="The monthly service. Optional, after the audit. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-light.svg" width="94%" align="middle">
+  <img alt="The monthly service. Optional, after the audit. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-service-light.svg" width="100%" align="middle">
 </picture></summary>
 
 - **What it is:** optional, after the audit. I work the fixes with your team.
@@ -76,7 +76,7 @@ I am one engineer, Christopher Queen.
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-dark.svg">
-  <img alt="The three checks, with their limits. Compiler gate, drift gate, health check. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-light.svg" width="94%" align="middle">
+  <img alt="The three checks, with their limits. Compiler gate, drift gate, health check. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-checks-light.svg" width="100%" align="middle">
 </picture></summary>
 
 **A model grades work, and nothing checks it.** CPCC Task Automation is a grading tool Christopher Queen built for his courses at Central Piedmont Community College (CPCC). Since [pull request #267](https://github.com/christopherqueenconsulting/cpcc_task_automation/pull/267), a real compiler decides whether code compiles before the model's score counts. If the compiler cannot run, the result is "cannot verify" and the model's judgment stands. One wrong "does not compile" verdict had dropped a submission's whole grade to the minimum. How often the model made that mistake was not measured, so there is no rate.
@@ -94,7 +94,7 @@ CPCC Task Automation and LEM are CQC projects. Panthera is Christopher Queen's p
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-dark.svg">
-  <img alt="Code, live CI and upstream fixes. 4 repos, 5 live checks, 6 merged fixes. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-light.svg" width="94%" align="middle">
+  <img alt="Code, live CI and upstream fixes. 4 repos, 5 live checks, 6 merged fixes. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-code-light.svg" width="100%" align="middle">
 </picture></summary>
 
 - **[LinkedIn Engagement Manager](https://github.com/christopherqueenconsulting/linkedin_engagement_manager)**: a live web app for LinkedIn content and engagement (FastAPI, Celery, Redis, MySQL, React, Docker). Its write-up lists its limits: deployed and CI-gated, no revenue.
