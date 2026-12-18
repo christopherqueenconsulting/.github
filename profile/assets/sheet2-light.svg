@@ -27,8 +27,7 @@
   </defs>
   <rect width="1280" height="470" rx="8" fill="#F6F6F2"/>
   <rect x="24" y="24" width="1232" height="422" fill="url(#g)"/>
-  <rect x="24" y="24" width="1232" height="422" fill="none" stroke="#0F1B2D" stroke-width="1.5"/>
-  <rect x="32" y="32" width="1216" height="406" fill="none" stroke="#A89816" stroke-width="1" opacity=".7"/>
+  <rect x="24" y="24" width="1232" height="422" fill="none" stroke="#A89816" stroke-width="1"/>
   <text class="h2" x="72" y="104">Where LLM features break, and what catches it</text>
   <text class="val" x="72" y="152">Failure</text>
   <text class="val" x="760" y="152">Check, running in a public repo</text>
