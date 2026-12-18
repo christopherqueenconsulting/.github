@@ -9,6 +9,13 @@
 </picture>
 </a>
 
+<a href="https://christopherqueenconsulting.com/schedule/?utm_source=github&utm_medium=org_profile">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-dark.svg">
+  <img alt="Book a 30-min call" src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-light.svg" width="300">
+</picture>
+</a>
+
 # Christopher Queen Consulting (CQC): change with receipts
 
 I grade your change trail first, in one&nbsp;week.
@@ -18,13 +25,6 @@ For B2B SaaS teams of 10 to 150 coding with Claude Code, Cursor or Copilot, befo
 An engineering read, not an audit opinion or readiness certification. I am not a CPA&nbsp;firm.
 
 I am one engineer, Christopher Queen.
-
-<a href="https://christopherqueenconsulting.com/schedule/?utm_source=github&utm_medium=org_profile">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-dark.svg">
-  <img alt="Book a 30-min call" src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/cta-light.svg" width="300">
-</picture>
-</a>
 
 <a href="https://github.com/gitchrisqueen/gitchrisqueen/blob/main/docs/PROOF.md">
 <picture>
