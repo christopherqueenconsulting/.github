@@ -8,6 +8,5 @@
     .d { font-size: 30px; font-weight: 400; fill: #555B66; }
   </style></defs>
   <rect x="1" y="1" width="718" height="148" rx="6" fill="#F6F6F2" stroke="#0F1B2D" stroke-width="1.5"/>
-  <rect x="6" y="6" width="708" height="138" rx="3" fill="none" stroke="#A89816" stroke-width="1" opacity=".7"/>
-  <g fill="none" stroke="#7C6D0F" stroke-width="2.5714285714285716"><rect x="33.2" y="49.08" width="57.6" height="51.839999999999996" rx="2"/><line x1="38.96" y1="62.04" x2="70.64" y2="62.04"/><line x1="38.96" y1="75.0" x2="70.64" y2="75.0"/><line x1="38.96" y1="87.96000000000001" x2="70.64" y2="87.96000000000001"/><line x1="76.4" y1="49.08" x2="76.4" y2="100.92"/></g><text class="t" x="122" y="64">AI Ops Audit: 1 week, $1,500</text><text class="d" x="122" y="108">Four grades, fix list, readout</text><g fill="none" stroke="#0F1B2D" stroke-width="2.2" stroke-linecap="round"><path d="M662 67.0 L674 81.0 L686 67.0"/></g>
+  <g fill="none" stroke="#7C6D0F" stroke-width="2.5714285714285716"><rect x="33.2" y="49.08" width="57.6" height="51.839999999999996" rx="2"/><line x1="38.96" y1="62.04" x2="70.64" y2="62.04"/><line x1="38.96" y1="75.0" x2="70.64" y2="75.0"/><line x1="38.96" y1="87.96000000000001" x2="70.64" y2="87.96000000000001"/><line x1="76.4" y1="49.08" x2="76.4" y2="100.92"/></g><text class="t" x="122" y="64">AI Ops Audit: 1 week, $1,500</text><text class="d" x="122" y="108">Four grades, fix list, readout</text>
 </svg>

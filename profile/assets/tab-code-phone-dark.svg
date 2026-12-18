@@ -8,6 +8,5 @@
     .d { font-size: 30px; font-weight: 400; fill: #A7A9AE; }
   </style></defs>
   <rect x="1" y="1" width="718" height="148" rx="6" fill="#12161D" stroke="#EDEBE3" stroke-width="1.5"/>
-  <rect x="6" y="6" width="708" height="138" rx="3" fill="none" stroke="#C8B53A" stroke-width="1" opacity=".7"/>
-  <g fill="none" stroke="#C8B53A" stroke-width="2.5714285714285716" stroke-linecap="round" stroke-linejoin="round"><path d="M50.480000000000004 57.72 L34.64 75.0 L50.480000000000004 92.28"/><path d="M73.52000000000001 57.72 L89.36 75.0 L73.52000000000001 92.28"/><line x1="66.32000000000001" y1="54.84" x2="57.68" y2="95.16"/></g><text class="t" x="122" y="64">Code and live CI</text><text class="d" x="122" y="108">4 repos, 5 checks, 6 upstream fixes</text><g fill="none" stroke="#EDEBE3" stroke-width="2.2" stroke-linecap="round"><path d="M662 67.0 L674 81.0 L686 67.0"/></g>
+  <g fill="none" stroke="#C8B53A" stroke-width="2.5714285714285716" stroke-linecap="round" stroke-linejoin="round"><path d="M50.480000000000004 57.72 L34.64 75.0 L50.480000000000004 92.28"/><path d="M73.52000000000001 57.72 L89.36 75.0 L73.52000000000001 92.28"/><line x1="66.32000000000001" y1="54.84" x2="57.68" y2="95.16"/></g><text class="t" x="122" y="64">Code and live CI</text><text class="d" x="122" y="108">4 repos, 5 checks, 6 upstream fixes</text>
 </svg>
