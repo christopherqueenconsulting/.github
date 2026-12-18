@@ -5,19 +5,19 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-dark-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-dark.svg">
-  <img alt="Christopher Queen Consulting home page. Change with receipts. Your auditor can pick changes an AI wrote. See them first. For B2B SaaS teams of 10 to 150 coding with Claude Code, Cursor or Copilot, before a SOC 2 or ISO 27001 audit or customer security review. The one-week AI Ops Audit, $1,500 fixed, grades four areas A to F from read-only records: checks (CI runs), cost tracking (statements, invoices, key lists), approvals (merge history) and undo paths (release history). An engineering read, not an audit opinion or readiness certification. CQC is not a CPA firm." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light.svg" width="100%">
+  <img alt="Christopher Queen Consulting: change with receipts. Your auditor can pick changes an AI wrote. See them first." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
 </a>
 
-**Christopher Queen Consulting (CQC): change with receipts.**
+# Christopher Queen Consulting (CQC): change with receipts
 
-**Your auditor can pick changes an AI wrote. CQC grades your change trail first, in one&nbsp;week.**
+I grade your change trail first, in one&nbsp;week.
 
 For B2B SaaS teams of 10 to 150 coding with Claude Code, Cursor or Copilot, before a SOC 2 or ISO 27001 audit or customer security review.
 
-An engineering read, not an audit opinion or readiness certification. CQC is not a CPA&nbsp;firm.
+An engineering read, not an audit opinion or readiness certification. I am not a CPA&nbsp;firm.
 
-One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
+I am one engineer, Christopher Queen.
 
 <a href="https://christopherqueenconsulting.com/schedule/?utm_source=github&utm_medium=org_profile">
 <picture>
@@ -40,16 +40,16 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
   <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-phone-dark.svg">
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-dark.svg">
-  <img alt="The AI Ops Audit: one week, $1,500. Four areas graded A to F, a ranked fix list, a report, a readout. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-light.svg" width="94%" align="middle">
+  <img alt="AI Ops Audit: one week, $1,500. Four A to F grades, fix list, report, readout. Select to open." src="https://raw.githubusercontent.com/christopherqueenconsulting/.github/main/profile/assets/tab-audit-light.svg" width="94%" align="middle">
 </picture></summary>
 
-- **What it is:** your change trail, graded A to F in four areas from read-only records: checks (CI runs), cost tracking (card statements, invoices, API-key lists), approvals (merge history) and undo paths (release history).
+- **What it is:** I grade your change trail A to F in four areas from read-only records: checks (CI runs), cost tracking (card statements, invoices, API-key lists), approvals (merge history) and undo paths (release history).
 - **Price:** $1,500, fixed. One week.
 - **You get:** four A to F grades, a ranked fix list, a report and a readout call.
 - **Guarantee:** In one week you get a graded receipt score for each of the four areas and a ranked fix list with sources. If you don't, you don't pay.
-- **How the guarantee works:** the week starts the next business day after CQC has the read-only access listed in the intake email. Not delivered by the end of that week: full refund within 5 business days.
-- **Access:** read-only. No production or customer data. Access ends at the readout. Key lists are names, owners and last-used dates, never key values. CQC signs your NDA before the first call.
-- **What CQC will not do:** sign off on your controls, guarantee audit opinions, deals or uptime, write a SOC 2 report, or pass a bot's step off as a person's approval.
+- **How the guarantee works:** the week starts the next business day after I have the read-only access listed in the intake email. Not delivered by the end of that week: full refund within 5 business days.
+- **Access:** read-only. No production or customer data. Access ends at the readout. Key lists are names, owners and last-used dates, never key values. I sign your NDA before the first call.
+- **What I will not do:** write your audit opinion or a readiness certification. The audit is an engineering read.
 
 [Read the audit page](https://christopherqueenconsulting.com/ai-ops-audit/?utm_source=github&utm_medium=org_profile).
 
@@ -58,9 +58,9 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
 <details>
 <summary><strong>The monthly service. Optional, after the audit.</strong></summary>
 
-- **What it is:** optional, after the audit. CQC works the fixes with your team.
-- **Exit:** a paid hand-off, when you want your team to run it without CQC.
-- **First client:** CQC has no published client engagement yet.
+- **What it is:** optional, after the audit. I work the fixes with your team.
+- **Exit:** a paid hand-off, when you want your team to run it without me.
+- **First client:** I have no published client engagement yet.
 
 [Read the home page offer section](https://christopherqueenconsulting.com/?utm_source=github&utm_medium=org_profile).
 
@@ -78,9 +78,9 @@ One engineer, Christopher Queen, in Jacksonville,&nbsp;Florida.
 
 **A release waits, and nobody is told.** LinkedIn Engagement Manager (LEM) is a live web app. Since [pull request #2194](https://github.com/christopherqueenconsulting/linkedin_engagement_manager/pull/2194), a classifier sorts each database migration. Safe, additive changes ship on their own; anything else holds and opens an issue. An hourly check alerts when a release has waited more than 3 hours. The classifier was run over the 134 migrations that existed at that pull request. It would have shipped 102 and held 32, each with a named reason. It has 68 tests.
 
-**A job runs green and produces nothing.** Panthera is a scheduled data pipeline on Christopher Queen's personal GitHub account. Since [pull request #66](https://github.com/gitchrisqueen/panthera/pull/66), a daily health check scores each finished day and opens an issue for a dead one. It flags a dead day the next morning, about 26 hours later at the earliest. Its threshold was set on past data, not held out.
+**A job runs green and produces nothing.** Panthera is a scheduled data pipeline on Christopher Queen's personal GitHub account. Since [pull request #66](https://github.com/gitchrisqueen/panthera/pull/66), a daily health check scores each finished day and opens an issue for a dead one. Its threshold was set on past data, not held out.
 
-These are CQC's own running systems. Sources and fuller caveats: [the project write-ups](https://github.com/gitchrisqueen/gitchrisqueen/blob/main/docs/PROOF.md).
+CPCC Task Automation and LEM are CQC projects. Panthera is Christopher Queen's personal project. Sources and fuller caveats: [the project write-ups](https://github.com/gitchrisqueen/gitchrisqueen/blob/main/docs/PROOF.md).
 
 </details>
 
@@ -110,13 +110,9 @@ Latest run of each check on its default branch, drawn live by shields.io from th
 Small fixes to tools CQC builds on, merged by each project's maintainers:
 
 - [langchain-ai/langchain #15251](https://github.com/langchain-ai/langchain/pull/15251): fixes LangChain's dev container build.
-- [PostHog/posthog-openclaw #15](https://github.com/PostHog/posthog-openclaw/pull/15) and [#35](https://github.com/PostHog/posthog-openclaw/pull/35): PostHog's LLM analytics plugin for OpenClaw reads its API key and host from environment variables when the config has none.
 - [taylorwilsdon/google_workspace_mcp #644](https://github.com/taylorwilsdon/google_workspace_mcp/pull/644): the Google Workspace MCP server reads the Google account from an environment variable in single-user mode.
-- [Martian-Engineering/lossless-claw #418](https://github.com/Martian-Engineering/lossless-claw/pull/418): a context-management plugin for OpenClaw reports success for a manual compaction when the context is already under target.
 - [future-agi/future-agi #1327](https://github.com/future-agi/future-agi/pull/1327): the eval log's explanation panel in this open-source LLM evaluation platform scrolls, so long explanations are not cut off.
 
 </details>
-
-The 30-day build, an agent eval harness as the sample scope, is described on its own page: [build details](https://build.christopherqueenconsulting.com/?utm_source=github&utm_medium=org_profile). It sits below the audit and the monthly service.
 
 [Contact](https://christopherqueenconsulting.com/contact-us/?utm_source=github&utm_medium=org_profile) or, for AI assistants, [christopherqueenconsulting.com/for-agents](https://christopherqueenconsulting.com/for-agents/?utm_source=github&utm_medium=org_profile). Christopher's own projects: [github.com/gitchrisqueen](https://github.com/gitchrisqueen).
